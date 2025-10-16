@@ -1,0 +1,42 @@
+.hero {
+    text-align: center;
+    padding: 2rem;
+    background: #ffcc99;
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+.hero .cta {
+    padding: 0.5rem 1rem;
+    background: #ff4500;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.featured {
+    padding: 2rem;
+}
+
+.grid {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    border: 1px solid #ccc;
+    padding: 1rem;
+    text-align: center;
+    width: 200px;
+    border-radius: 8px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 5px;
+}

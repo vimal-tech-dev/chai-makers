@@ -1,0 +1,46 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background: #ff4500;
+    color: white;
+
+    .hamburger {
+        display: none;
+        font-size: 1.5rem;
+        background: none;
+        border: none;
+        color: white;
+        cursor: pointer;
+    }
+
+    ul {
+        list-style: none;
+        display: flex;
+        gap: 1rem;
+        margin: 0;
+        padding: 0;
+
+        &.open {
+            display: block;
+            flex-direction: column;
+        }
+    }
+
+    a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    @media(max-width:768px) {
+        .hamburger {
+            display: block;
+        }
+
+        ul {
+            display: none;
+        }
+    }
+}
