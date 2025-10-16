@@ -1,7 +1,7 @@
 <h2>Food Categories</h2>
 <div class="grid">
-    <a routerLink="/menu" class="card">Burgers</a>
-    <a routerLink="/menu" class="card">Pizzas</a>
-    <a routerLink="/menu" class="card">Sides</a>
-    <a routerLink="/menu" class="card">Drinks</a>
+    <a [routerLink]="['/menu']" [queryParams]="{ category: 'Burgers' }" class="card">Burgers</a>
+    <a [routerLink]="['/menu']" [queryParams]="{ category: 'Pizzas' }" class="card">Pizzas</a>
+    <a [routerLink]="['/menu']" [queryParams]="{ category: 'Sides' }" class="card">Sides</a>
+    <a [routerLink]="['/menu']" [queryParams]="{ category: 'Drinks' }" class="card">Drinks</a>
 </div>

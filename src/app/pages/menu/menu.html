@@ -1,7 +1,7 @@
 <h2>Our Menu</h2>
 <div class="filters">
     <button *ngFor="let c of categories" (click)="filter=c">{{c}}</button>
-    <button (click)="filter=''">All</button>
+    <button (click)="clearFilter()">All</button>
 </div>
 
 <div class="grid">
@@ -9,6 +9,5 @@
         <img [src]="d.image" [alt]="d.name">
         <h3>{{d.name}}</h3>
         <p>{{d.description}}</p>
-        <!-- <p class="price">${{d.price}}</p> -->
     </div>
 </div>
