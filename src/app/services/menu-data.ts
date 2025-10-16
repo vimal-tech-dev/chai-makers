@@ -12,8 +12,8 @@ export class MenuData {
   private dishes: Dish[] = [
     { name: 'Cheese Burger', category: 'Burgers', description: 'Juicy Mayo with cheese', image: 'assets/burger.jpg' },
     { name: 'Pepperoni Pizza', category: 'Pizzas', description: 'Classic pizza with pepperoni', image: 'assets/pizza.jpg' },
-    { name: 'Golden Fries', category: 'Sides', description: 'Crispy fries', image: 'assets/fries.jpg' },
-    { name: 'Cola', category: 'Drinks', description: 'Refreshing soft drink', image: 'assets/cola.jpg' }
+    { name: 'Golden Fries', category: 'Sides', description: 'Crispy fries', image: 'assets/french-fries.jpg' },
+    { name: 'Coca-Cola', category: 'Drinks', description: 'Refreshing soft drink', image: 'assets/coca-cola.jpg' }
   ];
 
   getAllDishes() { return this.dishes; }

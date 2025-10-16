@@ -1,1 +1,150 @@
 /* You can add global styles to this file, and also import other style files */
+/* ===============================
+   🍔 Fast Food Corner Global Theme
+   =============================== */
+
+/* 🎨 Color Palette */
+:root {
+    --primary-color: #ff4500;
+    /* Vibrant fast-food orange */
+    --primary-hover: #ff6f3c;
+    --secondary-color: #fff3cd;
+    /* Soft cream */
+    --accent-color: #ffd700;
+    /* Golden yellow */
+    --text-color: #333;
+    --background-color: #fff8f0;
+    /* Light warm background */
+    --card-bg: #ffffff;
+    --border-color: #eee;
+}
+
+/* 🌍 Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+html,
+body {
+    // height: 100%;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    scroll-behavior: smooth;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* 🧭 Global Layout */
+app-root {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+router-outlet {
+    flex: 1;
+}
+
+/* ✨ Buttons */
+button,
+a.cta {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 0.7rem 1.5rem;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+button:hover,
+a.cta:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-2px);
+}
+
+button:active,
+a.cta:active {
+    transform: scale(0.98);
+}
+
+/* 🃏 Cards */
+.card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    padding: 1rem;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    }
+
+    img {
+        border-radius: 10px;
+        width: 100%;
+        height: auto;
+    }
+
+    h3 {
+        margin: 0.5rem 0;
+        color: var(--primary-color);
+    }
+
+    p {
+        font-size: 0.9rem;
+        color: #555;
+    }
+}
+
+/* 💬 Footer */
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 1.2rem 1rem;
+    font-size: 0.9rem;
+
+    a {
+        color: #fff;
+        text-decoration: underline;
+    }
+
+    a:hover {
+        color: var(--accent-color);
+    }
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+    .card {
+        margin-bottom: 1rem;
+    }
+}
+
+/* 🧭 Navbar Global Fix for Sticky */
+app-navbar {
+    position: sticky;
+    /* or fixed if you want it always on top */
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+/* Optional: prevent content jump under navbar */
+router-outlet {
+    display: block;
+    /* adjust to match navbar height */
+}

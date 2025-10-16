@@ -1,23 +1,70 @@
-form {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-    margin-top: 1rem;
-}
+.contact-page {
+    text-align: center;
+    padding: 2rem 1rem;
 
-input,
-textarea {
-    padding: 0.5rem;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    width: 100%;
-}
+    h2 {
+        font-size: 2rem;
+        color: #ff4500;
+        margin-bottom: 1rem;
+    }
 
-button {
-    padding: 0.5rem 1rem;
-    border: none;
-    background: #ff4500;
-    color: white;
-    border-radius: 5px;
-    cursor: pointer;
+    h3 {
+        font-size: 1.3rem;
+        margin-top: 1.5rem;
+        color: #333;
+    }
+
+    p {
+        line-height: 1.6;
+        color: #444;
+        margin-bottom: 1.5rem;
+    }
+
+    h4 {
+        font-size: 1.2rem;
+        color: #222;
+        margin-bottom: 1.5rem;
+
+        .phone-link {
+            color: #ff4500;
+            font-weight: bold;
+            text-decoration: underline;
+            text-decoration-color: blue;
+            transition: color 0.3s;
+
+            &:hover {
+                color: #ff6f3c;
+            }
+        }
+    }
+
+    iframe {
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        margin-bottom: 1.5rem;
+    }
+
+    .map-button {
+        margin-top: 1rem;
+
+        .open-map {
+            display: inline-block;
+            background-color: #ff4500;
+            color: #fff;
+            padding: 0.7rem 1.5rem;
+            border-radius: 30px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+
+            &:hover {
+                background-color: #ff6f3c;
+                transform: translateY(-2px);
+            }
+
+            &:active {
+                transform: scale(0.98);
+            }
+        }
+    }
 }
