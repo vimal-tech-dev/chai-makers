@@ -1,5 +1,10 @@
 <nav class="navbar" [class.scrolled]="scrolled">
-    <div class="brand">Chai Makers</div>
+    <div class="logo-container">
+        <a routerLink="/home" class="brand">
+            <img src="assets/logo_circle.png" alt="Chai Makers Logo" class="logo" />
+            <span class="brand-name">Chai Makers</span>
+        </a>
+    </div>
 
     <button class="hamburger" (click)="toggleMenu()" [class.active]="menuOpen">
         <span></span>
