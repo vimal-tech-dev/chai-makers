@@ -1,9 +1,10 @@
 <section class="categories-page">
     <h2>Food Categories</h2>
     <div class="grid">
+        <a [routerLink]="['/menu']" [queryParams]="{ category: 'Hot Drinks' }" class="card">Hot Drinks</a>
         <a [routerLink]="['/menu']" [queryParams]="{ category: 'Burgers' }" class="card">Burgers</a>
         <a [routerLink]="['/menu']" [queryParams]="{ category: 'Pizzas' }" class="card">Pizzas</a>
         <a [routerLink]="['/menu']" [queryParams]="{ category: 'Sides' }" class="card">Sides</a>
-        <a [routerLink]="['/menu']" [queryParams]="{ category: 'Drinks' }" class="card">Drinks</a>
+        <a [routerLink]="['/menu']" [queryParams]="{ category: 'Cold Drinks' }" class="card">Cold Drinks</a>
     </div>
 </section>

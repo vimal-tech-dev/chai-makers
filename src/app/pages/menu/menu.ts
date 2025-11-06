@@ -13,7 +13,7 @@ import { ActivatedRoute, Router } from '@angular/router';
 })
 export class Menu {
   dishes: Dish[] = [];
-  categories = ['Burgers', 'Pizzas', 'Sides', 'Drinks'];
+  categories = ['Hot Drinks','Burgers', 'Pizzas', 'Sides', 'Cold Drinks'];
   filter = '';
 
   constructor(
